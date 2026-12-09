@@ -63,8 +63,6 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus4.by@Vitebsk" tvg-name="Belarus-4 Vitebsk (1080p)" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="General",[BY] Belarus-4 Vitebsk (1080p)
 https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BelsatTV.pl@SD" tvg-name="Belsat TV (576i)" tvg-logo="https://i.imgur.com/qJyjSR6.png" group-title="General",[BY] Belsat TV (576i)
-https://iptv.prosto.tv/ch171/index.m3u8
 #EXTINF:-1 tvg-id="RadioMir.by@SD" tvg-name="Radio Mir (720p)" tvg-logo="https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg" group-title="General",[BY] Radio Mir (720p)
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Soyuzny.ru@SD" tvg-name="Soyuzny (576p)" tvg-logo="https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png" group-title="General",[BY] Soyuzny (576p)
@@ -915,10 +913,16 @@ http://78.96.33.89:8080
 https://netstreaming.eu/tv1.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD" tvg-name="TVR 1 (1440p)" tvg-logo="https://i.imgur.com/CcUX1gB.png" group-title="General",[RO] TVR 1 (1440p)
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR1.ro@HD" tvg-name="TVR 1 HD (1080i)" tvg-logo="https://i.imgur.com/CcUX1gB.png" group-title="General",[RO] TVR 1 HD (1080i)
+https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVR2.ro@SD" tvg-name="TVR 2 (1440p)" tvg-logo="https://i.imgur.com/mKouHIZ.png" group-title="General",[RO] TVR 2 (1440p)
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR2.ro@HD" tvg-name="TVR 2 HD (1080i)" tvg-logo="https://i.imgur.com/mKouHIZ.png" group-title="General",[RO] TVR 2 HD (1080i)
+https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVR3.ro@SD" tvg-name="TVR 3 (1440p)" tvg-logo="https://i.imgur.com/yHCuTap.png" group-title="General",[RO] TVR 3 (1440p)
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR3.ro@HD" tvg-name="TVR 3 HD (1080i)" tvg-logo="https://i.imgur.com/yHCuTap.png" group-title="General",[RO] TVR 3 HD (1080i)
+https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
 #EXTINF:-1 tvg-id="TVRCluj.ro@SD" tvg-name="TVR Cluj (1440p)" tvg-logo="https://i.imgur.com/RkDra93.png" group-title="General",[RO] TVR Cluj (1440p)
 https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRCraiova.ro@SD" tvg-name="TVR Craiova (1440p)" tvg-logo="https://i.imgur.com/vxWbQiy.png" group-title="General",[RO] TVR Craiova (1440p)
@@ -2537,46 +2541,36 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSport.ro@SD" tvg-name="AntenaSport" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-title="Sports",[RO] AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-name="Digi Sport 1 HD (1080i)" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports",[RO] Digi Sport 1 HD (1080i)
+http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-name="Digi Sport 2 (1080i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Sports",[RO] Digi Sport 2 (1080i)
+http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports",[RO] Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
-#EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-name="Digi Sport 4 (576i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports",[RO] Digi Sport 4 (576i)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm
+#EXTINF:-1 tvg-id="DigiSport3.ro@HD" tvg-name="Digi Sport 3 HD (1080i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports",[RO] Digi Sport 3 HD (1080i)
+http://92.83.151.161:8808/play/a048/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-name="Digi Sport 4 (1080i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports",[RO] Digi Sport 4 (1080i)
+http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@Romania" tvg-name="Eurosport 1 Romania" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",[RO] Eurosport 1 Romania
 http://89.44.231.73:7000/eurosport
 #EXTINF:-1 tvg-id="Eurosport2.fr@Romania" tvg-name="Eurosport 2 Romania" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",[RO] Eurosport 2 Romania
 http://89.44.231.73:7000/eurosport2
-#EXTINF:-1 tvg-id="Formula1AntenaPlay.ro@SD" tvg-name="Formula 1 AntenaPlay (576p) [Not 24/7]" tvg-logo="https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png" group-title="Sports",[RO] Formula 1 AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
-#EXTINF:-1 tvg-id="Formula2AntenaPlay.ro@SD" tvg-name="Formula 2 AntenaPlay (576p) [Not 24/7]" tvg-logo="https://assets.antenaplay.ro/2024/02/28/YW9VML2K4hpFUKMHme97.png" group-title="Sports",[RO] Formula 2 AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD" tvg-name="NBA AntenaPlay (576p)" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-title="Sports",[RO] NBA AntenaPlay (576p)
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" tvg-name="NHL AntenaPlay (576p) [Not 24/7]" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Sports",[RO] NHL AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" tvg-name="NHL AntenaPlay (576i) [Not 24/7]" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Sports",[RO] NHL AntenaPlay (576i) [Not 24/7]
+https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
 #EXTINF:-1 tvg-id="PrimaPPV3.ro@SD" tvg-name="Prima PPV 3 (576p)" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/99e3b9471f4939aaa6acc29c2df971dc.png" group-title="Sports",[RO] Prima PPV 3 (576p)
 https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8
 #EXTINF:-1 tvg-id="PrimaSport1.ro@SD" tvg-name="Prima Sport 1 (576p)" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="Sports",[RO] Prima Sport 1 (576p)
 http://91.235.165.117:8001/play/a07x/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport1.ro@HD" tvg-name="Prima Sport 1 HD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="Sports",[RO] Prima Sport 1 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
 #EXTINF:-1 tvg-id="PrimaSport2.ro@SD" tvg-name="Prima Sport 2 (576p)" tvg-logo="https://i.imgur.com/hROcepe.png" group-title="Sports",[RO] Prima Sport 2 (576p)
 http://91.235.165.117:8001/play/a07y/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport2.ro@HD" tvg-name="Prima Sport 2 HD" tvg-logo="https://i.imgur.com/hROcepe.png" group-title="Sports",[RO] Prima Sport 2 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm
 #EXTINF:-1 tvg-id="PrimaSport3.ro@SD" tvg-name="Prima Sport 3 (576p)" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802" group-title="Sports",[RO] Prima Sport 3 (576p)
 http://91.235.165.117:8001/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport3.ro@HD" tvg-name="Prima Sport 3 HD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802" group-title="Sports",[RO] Prima Sport 3 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm
 #EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-name="Prima Sport 4 (576p)" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Sports",[RO] Prima Sport 4 (576p)
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro@HD" tvg-name="Prima Sport 4 HD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Sports",[RO] Prima Sport 4 HD
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
-#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" tvg-name="Prima Sport 5 HD" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="Sports",[RO] Prima Sport 5 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm
-#EXTINF:-1 tvg-id="PrimaSportPPV1.ro@SD" tvg-name="Prima Sport PPV 1" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/b05ce5d64523401d0fc3225c5b629019.png" group-title="Sports",[RO] Prima Sport PPV 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm
-#EXTINF:-1 tvg-id="PrimaSportPPV2.ro@SD" tvg-name="Prima Sport PPV 2" tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/a8c4cd410038eab9d207fd2f15d4d1ce.png" group-title="Sports",[RO] Prima Sport PPV 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm
 #EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD" tvg-name="Realitatea Sportiva (720p)" tvg-logo="https://i.imgur.com/BaEyZto.png" group-title="Sports",[RO] Realitatea Sportiva (720p)
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-name="Sport Extra (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755" group-title="Sports",[RO] Sport Extra (576p)
@@ -2663,8 +2657,8 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
 http://185.121.1.163:8083/FootballHD/index.m3u8
 #EXTINF:-1 tvg-id="TurkmenistanSport.tm@SD" tvg-name="Turkmenistan Sport (406p) [Not 24/7]" tvg-logo="https://i.imgur.com/n6vITLu.png" group-title="Sports",[TM] Turkmenistan Sport (406p) [Not 24/7]
 https://alpha.tv.online.tm/hls/ch004.m3u8
-#EXTINF:-1 tvg-id="MEGOGOSport.ua@SD" tvg-name="MEGOGO Sport (1080p)" tvg-logo="https://i.imgur.com/5JmT4mW.png" group-title="Sports",[UA] MEGOGO Sport (1080p)
-http://5.188.159.128:8070/megogo_sport/index.m3u8
+#EXTINF:-1 tvg-id="MEGOGOSport.ua@SD" tvg-name="MEGOGO Sport" tvg-logo="https://i.imgur.com/5JmT4mW.png" group-title="Sports",[UA] MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-id="SuspilneSport.ua@SD" tvg-name="Suspilne. Sport [Geo-blocked]" tvg-logo="https://i.imgur.com/16IhU0M.png" group-title="Sports",[UA] Suspilne. Sport [Geo-blocked]
 https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="UPLTV.ua@SD" tvg-name="UPL.TV" tvg-logo="https://s4.vcdn.biz/static/f/9219528031/image.jpg" group-title="Sports",[UA] UPL.TV
@@ -3180,13 +3174,13 @@ http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music",[RU] BRIDGE (576p)
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" tvg-name="BRIDGE Classic (576p)" tvg-logo="https://i.imgur.com/JJTQq81.png" group-title="Music",[RU] BRIDGE Classic (576p)
-http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
+https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BRIDGEDance.ru@SD" tvg-name="BRIDGE Dance (720p) [Geo-blocked]" tvg-logo="https://bridgemusic.ru/s/img/channels/dance-white.svg" group-title="Music",[RU] BRIDGE Dance (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 #EXTINF:-1 tvg-id="BRIDGEDeluxe.ru@SD" tvg-name="BRIDGE Deluxe (1080p)" tvg-logo="https://i.imgur.com/EazL8w7.png" group-title="Music",[RU] BRIDGE Deluxe (1080p)
 http://31.148.48.15/Bridge_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" tvg-name="BRIDGE Hits (576p)" tvg-logo="https://i.imgur.com/sIW9oR4.png" group-title="Music",[RU] BRIDGE Hits (576p)
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEJazz.ru@SD" tvg-name="BRIDGE Jazz (720p) [Geo-blocked]" tvg-logo="https://bridgemusic.ru/s/img/channels/jazz-white.svg" group-title="Music",[RU] BRIDGE Jazz (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 #EXTINF:-1 tvg-id="BRIDGERap.ru@SD" tvg-name="BRIDGE Rap (720p) [Geo-blocked]" tvg-logo="https://bridgemusic.ru/s/img/channels/rap-logo-dark.svg" group-title="Music",[RU] BRIDGE Rap (720p) [Geo-blocked]
@@ -3574,9 +3568,9 @@ http://92.114.85.87:8003/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Romania" tvg-name="AMC Europe Romania (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies",[RO] AMC Europe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8
 #EXTINF:-1 tvg-id="AXNBlack.us@Romania" tvg-name="AXN Black (United States) Romania (576i)" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="Movies",[RO] AXN Black (United States) Romania (576i)
-https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8
-#EXTINF:-1 tvg-id="AXNCEE.es@RomaniaHD" tvg-name="AXN CEE Romania HD (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies",[RO] AXN CEE Romania HD (576i)
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+http://92.83.151.161:8808/play/a053/index.m3u8
+#EXTINF:-1 tvg-id="AXNCEE.es@RomaniaHD" tvg-name="AXN CEE Romania HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies",[RO] AXN CEE Romania HD (1080i)
+http://92.83.151.161:8808/play/a049/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-name="Bollywood Classic Romania (576p)" tvg-logo="https://i.imgur.com/ugPo6ca.png" group-title="Movies",[RO] Bollywood Classic Romania (576p)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-name="Cinemaraton Plus (1080i)" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="Movies",[RO] Cinemaraton Plus (1080i)
@@ -4589,14 +4583,14 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-name="Discovery Channel (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",[RO] Discovery Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
+#EXTINF:-1 tvg-id="Diva.ro@HD" tvg-name="Diva (1080i)" tvg-logo="https://i.imgur.com/bgBZgW0.png" group-title="Entertainment",[RO] Diva (1080i)
+http://92.83.151.161:8808/play/a052/index.m3u8
 #EXTINF:-1 tvg-id="HappyChannel.ro@HD" tvg-name="Happy Channel HD (1080i)" tvg-logo="https://i.imgur.com/kpFaiku.png" group-title="Entertainment",[RO] Happy Channel HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 #EXTINF:-1 tvg-id="Insulanonstop.ro@SD" tvg-name="Insula non stop (576i)" tvg-logo="https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png" group-title="Entertainment",[RO] Insula non stop (576i)
 https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
 #EXTINF:-1 tvg-id="MireasaPlus.ro@SD" tvg-name="Mireasa+ (480p)" tvg-logo="https://i.imgur.com/URwmGuY.png" group-title="Entertainment",[RO] Mireasa+ (480p)
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
-#EXTINF:-1 tvg-id="red.ru@SD" tvg-name=".red (576p)" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="Entertainment",[RU] .red (576p)
-http://5.188.159.128:8070/RED/index.m3u8
 #EXTINF:-1 tvg-id="red.ru@HD" tvg-name=".red HD (1080p)" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="Entertainment",[RU] .red HD (1080p)
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD" tvg-name="2x2 (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" group-title="Entertainment",[RU] 2x2 (576p)
@@ -5011,6 +5005,8 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4
 http://91.235.165.117:8001/play/a08t/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.ro@SD" tvg-name="National Geographic (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",[RO] National Geographic (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.ro@HD" tvg-name="National Geographic (Romania) HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",[RO] National Geographic (Romania) HD (1080i)
+http://92.83.151.161:8808/play/a042/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.ro@HD" tvg-name="National Geographic Wild (Romania) HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary",[RO] National Geographic Wild (Romania) HD (1080i)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.ro@SD" tvg-name="Viasat Explore (Romania)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="Documentary",[RO] Viasat Explore (Romania)
