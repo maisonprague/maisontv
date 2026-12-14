@@ -263,6 +263,8 @@ https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
 https://ventdelnord.tv:8080/escala/directe.m3u8
 #EXTINF:-1 tvg-id="Canal2000.es@SD" tvg-name="Canal 2000 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9RoBASf.png" group-title="General",[ES] Canal 2000 (720p) [Not 24/7]
 http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
+#EXTINF:-1 tvg-id="Canal25TVBarbastro.es@SD" tvg-name="Canal 25 TV Barbastro (1080p)" tvg-logo="https://i.imgur.com/p6YA5k0.png" group-title="General",[ES] Canal 25 TV Barbastro (1080p)
+https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 #EXTINF:-1 tvg-id="Canal3TVBiar.es@SD" tvg-name="Canal 3 TV Biar (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/cnKCZkK.png" group-title="General",[ES] Canal 3 TV Biar (480p) [Not 24/7]
 https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1 tvg-id="Canal33Madrid.es@SD" tvg-name="Canal 33 Madrid (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg" group-title="General",[ES] Canal 33 Madrid (720p)
@@ -275,6 +277,10 @@ https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
 https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Tenerife.es@Main" tvg-name="Canal 4 Tenerife" tvg-logo="https://i.imgur.com/Egymir4.png" group-title="General",[ES] Canal 4 Tenerife
 https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
+#EXTINF:-1 tvg-id="Canal45Andujar.es@SD" tvg-name="Canal 45 Andujar (576p)" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="General",[ES] Canal 45 Andujar (576p)
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+#EXTINF:-1 tvg-id="Canal56Castellon.es@SD" tvg-name="Canal 56 Castellon (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/pwRVbCz.png" group-title="General",[ES] Canal 56 Castellon (576p) [Not 24/7]
+https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-id="Canal7TeleValencia.es@SD" tvg-name="Canal 7 TeleValencia (576p)" tvg-logo="https://i.imgur.com/ILfXDRs.png" group-title="General",[ES] Canal 7 TeleValencia (576p)
 https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCoinTV.es@SD" tvg-name="Canal Coin TV" tvg-logo="https://i.imgur.com/3QPJIpa.png" group-title="General",[ES] Canal Coin TV
@@ -289,6 +295,8 @@ https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 #EXTINF:-1 tvg-id="CanalTaronjaAnoia.es@SD" tvg-name="Canal Taronja Anoia (1080p)" tvg-logo="https://i.imgur.com/RP8VcqZ.png" group-title="General",[ES] Canal Taronja Anoia (1080p)
 https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalCostaHuelva.es@SD" tvg-name="CanalCosta Huelva (1080p)" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="General",[ES] CanalCosta Huelva (1080p)
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CostaNoroesteTVSanlucardeBarrameda.es@SD" tvg-name="Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/iM9AN6Z.png" group-title="General",[ES] Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="DiezTVLasVillas.es@SD" tvg-name="Diez TV Las Villas (1080p)" tvg-logo="https://i.imgur.com/QTA40lP.png" group-title="General",[ES] Diez TV Las Villas (1080p)
@@ -373,6 +381,12 @@ https://common01.todostreaming.es/live/ribera-livestream.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 #EXTINF:-1 tvg-id="RTVManilva.es@SD" tvg-name="RTV Manilva (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/zKgrnXx.png" group-title="General",[ES] RTV Manilva (1080p) [Not 24/7]
 https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8
+#EXTINF:-1 tvg-id="SalTelevisionCadiz.es@SD" tvg-name="Sal Television Cadiz" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" group-title="General",[ES] Sal Television Cadiz
+https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tac12CampdeTarragona.es@SD" tvg-name="Tac12 Camp de Tarragona (1080p)" tvg-logo="https://i.imgur.com/XHOVbSu.png" group-title="General",[ES] Tac12 Camp de Tarragona (1080p)
+https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TEFEivissaiFormentera.es@SD" tvg-name="TEF Eivissa i Formentera" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="General",[ES] TEF Eivissa i Formentera
+https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-id="TeleElx.es@SD" tvg-name="Tele Elx (1080p)" tvg-logo="https://i.imgur.com/w5NTWpl.png" group-title="General",[ES] Tele Elx (1080p)
 https://tvdirecto.teleelx.es/stream/teleelx.m3u8
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-name="Tele Safor (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/EowJfr0.png" group-title="General",[ES] Tele Safor (720p) [Not 24/7]
@@ -389,10 +403,14 @@ https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 https://video1.lhdserver.es/teleribera/live.m3u8
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-name="TeleVigo (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/4iVmlFa.png" group-title="General",[ES] TeleVigo (1080p) [Not 24/7]
 https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8
+#EXTINF:-1 tvg-id="TelevisionArandadeDuero.es@SD" tvg-name="Television Aranda de Duero (720p)" tvg-logo="https://i.imgur.com/FwIIdKG.png" group-title="General",[ES] Television Aranda de Duero (720p)
+https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 #EXTINF:-1 tvg-id="TelevisiondeSanVicente.es@SD" tvg-name="Television de San Vicente (1080p)" tvg-logo="https://i.imgur.com/oLnrf0d.png" group-title="General",[ES] Television de San Vicente (1080p)
 https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
 #EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-name="Tenerife Plus TV" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" group-title="General",[ES] Tenerife Plus TV
 https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
+#EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es@SD" tvg-name="Torrevision Alhaurin de la Torre" tvg-logo="https://i.imgur.com/3Kb01OO.png" group-title="General",[ES] Torrevision Alhaurin de la Torre
+https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TuyaLaJandaTelevision.es@SD" tvg-name="Tuya La Janda Television (720p)" tvg-logo="https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png" group-title="General",[ES] Tuya La Janda Television (720p)
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlmassora.es@SD" tvg-name="TV Almassora (1080p)" tvg-logo="https://i.imgur.com/syeJXGh.png" group-title="General",[ES] TV Almassora (1080p)
@@ -2439,8 +2457,8 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-name="Africa 24 Sport (1080p)" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="Sports",[FR] Africa 24 Sport (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-name="beIN Sports 1 France (720p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports",[FR] beIN Sports 1 France (720p)
-http://92.118.39.47:8081/bein1fr/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-name="beIN Sports 1 France (1080p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports",[FR] beIN Sports 1 France (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="Equidia.fr@SD" tvg-name="Equidia (1080p)" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports",[FR] Equidia (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@France" tvg-name="Eurosport 1 (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",[FR] Eurosport 1 (1080p)
@@ -2585,10 +2603,10 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSport.ro@SD" tvg-name="AntenaSport" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-title="Sports",[RO] AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-name="Digi Sport 1 HD (1080p)" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports",[RO] Digi Sport 1 HD (1080p)
+http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-name="Digi Sport 2 (1080i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Sports",[RO] Digi Sport 2 (1080i)
 http://92.83.151.161:8808/play/a046/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports",[RO] Digi Sport 3 (576i)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD" tvg-name="Digi Sport 3 HD (1080i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports",[RO] Digi Sport 3 HD (1080i)
 http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-name="Digi Sport 4 (1080i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports",[RO] Digi Sport 4 (1080i)
@@ -2707,8 +2725,6 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior (1080p)" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports",[US] American Ninja Warrior (1080p)
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
-#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-name="beIN Sports USA (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="Sports",[US] beIN Sports USA (576p)
-https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="beIN SPORTS XTRA (1080p)" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",[US] beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN SPORTS XTRA en Espanol (1080p)" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Sports",[US] beIN SPORTS XTRA en Espanol (1080p)
@@ -4123,6 +4139,8 @@ https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg0
 http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTeen.de@IT" tvg-name="Pluto TV Teen IT (720p)" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="Kids",[IT] Pluto TV Teen IT (720p)
 https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo (720p)" tvg-logo="https://i.imgur.com/9gCxiDy.png" group-title="Kids",[IT] Rai Yoyo (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super! (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" group-title="Kids",[IT] Super! (720p)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-name="Super! iCarly" tvg-logo="https://i.imgur.com/IWcQfF2.png" group-title="Kids",[IT] Super! iCarly
